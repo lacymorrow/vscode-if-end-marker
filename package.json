@@ -164,7 +164,7 @@
     "@types/node": "26.x",
     "@types/vscode": "~1.74.0",
     "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "glob": "^13.0.6",
     "husky": "^9.1.7",
     "mocha": "^11.8.0",
